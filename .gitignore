@@ -1,0 +1,18 @@
+# 依赖与构建产物
+node_modules/
+__pycache__/
+*.pyc
+
+# 操作系统 / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 日志与临时文件
+*.log
+*.tmp
+
+# Playwright 运行产物（保留 examples 里已沉淀的 screenshots/）
+test-results/
+playwright-report/
